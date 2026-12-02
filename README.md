@@ -54,6 +54,28 @@ Every step is recorded with the rows before, rows after and rows affected (`docs
 - Pilot a reminder for appointments booked 4+ days ahead that received no SMS (33.3% no-show vs 27.7% with SMS).
 - Randomly send SMS to half of the patients to measure its real effect.
 
+## Key charts
+
+**Waiting time is the strongest pattern.** No-show rate rises from 4.6% on the same day to 33.0% at 31+ days (bars show 95% confidence intervals).
+
+<img src="outputs/figures/06_no_show_by_lead_time.png" alt="No-show rate by waiting time" width="720">
+
+**8+ day bookings are 36% of appointments but 57% of all no-shows.**
+
+<img src="outputs/figures/12_share_of_noshows_by_lead.png" alt="Share of appointments and no-shows by waiting time" width="720">
+
+**Age and waiting time together.** The highest risk is ages 5-34 booked 15+ days ahead (36-41%).
+
+<img src="outputs/figures/13_risk_heatmap.png" alt="No-show rate heatmap by age group and waiting time" width="720">
+
+**The SMS paradox.** Raw SMS recipients miss more, but within the same waiting-time group they miss less.
+
+<img src="outputs/figures/10_sms_within_lead_group.png" alt="SMS and no-show within waiting-time groups" width="720">
+
+**Adjusted odds ratios** (1 = no effect). Waiting-time groups are shown in the notebook and dashboard.
+
+<img src="outputs/figures/11_adjusted_odds_ratios.png" alt="Adjusted odds ratios" width="720">
+
 ## Limitations
 
 - Only about 6 weeks of appointment dates, from one system in Brazil.
