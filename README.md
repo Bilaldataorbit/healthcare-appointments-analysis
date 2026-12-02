@@ -2,6 +2,8 @@
 
 Why do patients miss their medical appointments? This project cleans a real public healthcare dataset and looks for patterns in who misses appointments and when, using Python (pandas, statsmodels) and a Streamlit dashboard.
 
+**Live dashboard:** [healthcare-appointments-analysis on Streamlit Cloud](https://healthcare-appointments-analysis-ncq6hvzewgdys9yhnryv57.streamlit.app/)
+
 **Main finding:** waiting time is the strongest pattern. Same-day appointments are missed 4.6% of the time; appointments booked 8 or more days ahead are missed 32.1% of the time, and they produce 57.1% of all no-shows.
 
 ## Question
@@ -24,6 +26,7 @@ notebooks/
   03_no_show_factors.ipynb         scholarship, chronic conditions, SMS paradox, logistic regression
   04_summary_and_recommendations.ipynb   summary tables, recommendations, findings
 app/dashboard.py                   Streamlit dashboard (reads only summary tables)
+scripts/keepalive.py               keeps the live dashboard awake (used by a scheduled GitHub Action)
 outputs/tables/                    aggregated CSV tables used by the dashboard
 outputs/figures/                   charts
 docs/                              cleaning log and key findings
