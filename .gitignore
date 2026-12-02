@@ -1,0 +1,16 @@
+﻿__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+~$*.xlsx
+# raw data is not re-distributed (licence CC BY-NC-SA 4.0): download it from Kaggle
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep

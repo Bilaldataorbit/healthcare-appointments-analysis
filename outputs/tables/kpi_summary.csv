@@ -1,0 +1,12 @@
+metric,value
+Appointments,110516.0
+Unique patients,62296.0
+Overall no-show rate (%),20.188027073003003
+Same-day appointments (% of all),34.89178037569221
+"No-show rate, same day (%)",4.647182386348902
+Appointments booked 8+ days ahead (% of all),35.98754931412646
+"No-show rate, booked 8+ days ahead (%)",32.055214723926376
+Share of all no-shows from 8+ day bookings (%),57.142216843709384
+"Booked 4+ days ahead, no SMS: appointments",22707.0
+"Booked 4+ days ahead, no SMS: no-show rate (%)",33.34214118994143
+"Booked 4+ days ahead, SMS sent: no-show rate (%)",27.739696312364426
