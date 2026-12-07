@@ -79,7 +79,7 @@ excel/                                      Excel workbook (local only, contains
 docs/                                       cleaning log, key findings
 ```
 
-Download the data from Kaggle, save it as `data/raw/KaggleV2-May-2016.csv`, then run the notebooks in order and `streamlit run app/dashboard.py`.
+Download the data from [Kaggle (Medical Appointment No Shows)](https://www.kaggle.com/datasets/joniarroba/noshowappointments), save it as `data/raw/KaggleV2-May-2016.csv`, then run the notebooks in order and `streamlit run app/dashboard.py`. 
 
 ```bash
 git clone https://github.com/Bilaldataorbit/healthcare-appointments-analysis.git
