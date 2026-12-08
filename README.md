@@ -4,7 +4,7 @@ A case study on 110,516 real appointments from a clinic system in Brazil: what p
 
 ## The answer in one number
 
-**Appointments booked 8 or more days ahead are 36% of all bookings but 57% of all no-shows** (32.1% of them are missed, against 4.6% for same-day appointments).
+**Appointments booked 8 or more days ahead are 36% of all bookings but 57% of all no-shows** (32.1% of them are missed, against 4.6% for same-day appointments).(32.1% is the no-show rate for all bookings made 8 or more days ahead; 33.0% is for the 31+ day group only.)
 
 ## Start here (3 minutes)
 
@@ -40,7 +40,7 @@ A case study on 110,516 real appointments from a clinic system in Brazil: what p
 
 ## The same analysis in Excel
 
-I also built the analysis in Excel: a cleaned data table, a formula-based summary (COUNTIFS and AVERAGEIFS) that matches the Python results, PivotTables, combo charts, and slicers for gender, SMS and scholarship. The workbook is not published because it contains the dataset; the screenshot shows the dashboard.
+I also built the analysis in Excel: a cleaned data table, a formula-based summary (COUNTIFS and AVERAGEIFS) that matches the Python results, PivotTables, combo charts, and slicers for gender, SMS and scholarship. The workbook is in [`excel/healthcare_no_show_analysis.xlsx`](excel/healthcare_no_show_analysis.xlsx). It contains the cleaned data (110,516 rows), so the same licence applies as for the original dataset (CC BY-NC-SA 4.0, see credit below).
 
 <img src="docs/dashboard_excel.png" alt="Excel dashboard with PivotCharts and slicers" width="760">
 
@@ -75,7 +75,7 @@ notebooks/03_no_show_factors.ipynb          SMS paradox, logistic regression
 notebooks/04_summary_and_recommendations.ipynb   summary tables and recommendations
 app/dashboard.py                            Streamlit dashboard (reads only summary tables)
 outputs/tables, outputs/figures             aggregated tables and charts
-excel/                                      Excel workbook (local only, contains the data)
+excel/                                      Excel workbook (cleaned data, PivotTables, dashboard)
 docs/                                       cleaning log, key findings
 ```
 
@@ -93,3 +93,4 @@ Tools: Python (pandas, SciPy, statsmodels, matplotlib, Plotly, Streamlit), Excel
 **Data:** Kaggle "Medical Appointment No Shows" (`KaggleV2-May-2016.csv`), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The raw data is not included here. Portfolio and learning use, non-commercial.
 
 **Author:** Bilal Raza · [GitHub](https://github.com/Bilaldataorbit)
+ 
